@@ -4,7 +4,7 @@
    新しい版は「待ち」になり、画面の「新しい版に更新する」を押すか、この灯守の画面をすべて閉じて開き直すと入れ替わる。
    セーブはブラウザの保存領域（localStorage）にあり、ここで控えるものとは別なので、入れ替わっても消えない */
 'use strict';
-const VERSION = 'c758ad21650b';
+const VERSION = '5e54f2f7727e';
 const CACHE = 'himori-' + VERSION;
 const FILES = ["./","manifest.webmanifest","icon-192.png","icon-512.png","icon-maskable-512.png","apple-touch-icon.png"];   // './' が本体（index.html）
 const HOME = new URL('./', self.location).pathname;
